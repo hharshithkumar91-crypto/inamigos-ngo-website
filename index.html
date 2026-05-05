@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos NGO</title>
+
+```
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+```
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <h2>InAmigos</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact">Join</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<header>
+    <div class="overlay">
+        <h1>🌍 InAmigos NGO</h1>
+        <p>Small Actions. Big Impact. Better Tomorrow ❤️</p>
+        <button onclick="document.getElementById('contact').scrollIntoView()">Join Us</button>
+    </div>
+</header>
+
+<!-- ABOUT -->
+
+<section id="about" class="fade">
+    <h2>About Us</h2>
+    <p>
+        InAmigos is a passionate community of changemakers dedicated to creating a positive impact.
+        We focus on education, environment, and helping communities grow with dignity and opportunity.
+    </p>
+    <p>
+        We are a group helping people through education, environment, and support programs.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="fade">
+    <h2>Our Projects</h2>
+    <div class="container">
+
+```
+    <div class="card">
+        <h3>📚 Education for All</h3>
+        <p>Providing free education and mentorship to underprivileged children.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌱 Green Earth</h3>
+        <p>Tree plantation drives for a cleaner and greener environment.</p>
+    </div>
+
+    <div class="card">
+        <h3>🍲 Hunger Relief</h3>
+        <p>Distributing food to families in need.</p>
+    </div>
+
+    <div class="card">
+        <h3>👩‍🎓 Skill Development</h3>
+        <p>Training youth for better job opportunities.</p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<!-- IMPACT -->
+
+<section id="impact" class="fade">
+    <h2>Our Impact</h2>
+    <ul>
+        <li>✔ 1000+ children educated</li>
+        <li>✔ 500+ trees planted</li>
+        <li>✔ 2000+ meals distributed</li>
+        <li>✔ 100+ volunteers engaged</li>
+    </ul>
+</section>
+
+<!-- GALLERY -->
+
+<section class="fade">
+    <h2>Gallery</h2>
+    <img src="images/ngo_empowerment.jpg" alt="NGO empowerment">
+    <img src="images/ngo.jpg" alt="Volunteers helping">
+    <img src="images/ngos.jpg" alt="NGO events">
+    <img src="images/combined.jpg" alt="Community impact">
+    <img src="images/study.jpg" alt="Children education">
+</section>
+
+<!-- CTA -->
+
+<section id="contact" class="cta fade">
+    <h2>Join Us</h2>
+    <p>Be the reason someone smiles today ❤️</p>
+
+
+<a href="https://inamigosfoundation.org.in/" target="_blank" rel="noopener noreferrer">
+    <button>Become Volunteer👈</button>
+</a>
+
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>📧 contact@inamigos.org</p>
+    <p>#InAmigos</p>
+    <div class="social-links">
+        <a href="https://github.com/hharshithkumar91-crypto" target="_blank" rel="noopener noreferrer" class="social-icon">🐙 GitHub</a>
+    </div>
+    <p>© 2026 InAmigos NGO</p>
+</footer>
+
+<!-- SCROLL ANIMATION -->
+
+<script>
+    const faders = document.querySelectorAll('.fade');
+
+    window.addEventListener('scroll', () => {
+        faders.forEach(el => {
+            const top = el.getBoundingClientRect().top;
+            if (top < window.innerHeight - 100) {
+                el.classList.add('show');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
